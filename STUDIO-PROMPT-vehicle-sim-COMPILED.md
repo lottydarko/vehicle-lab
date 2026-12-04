@@ -44,3 +44,17 @@ Build me a vehicle simulator. I am sitting in the driver's seat of a Soviet hove
 ## Amendment 18 — The Free Stack
 
 Add these packages and use them: **@dimforge/rapier3d-compat** (the Rapier physics engine) runs the car's physics — the hover float, the bob, collisions with the pads and blocks, the drift — real physics underneath, tuned soft and forgiving exactly as the handling law describes. **postprocessing** carries the graphics pass (the bloom above all). three.js and Vite are already the base and stay. Nothing else changes.
+
+## Amendment 19 — The City (phase 2)
+
+The test pad grows into the city it was always facing. Keep the car, the cockpit, and every system exactly as built — this amendment builds the world around them.
+
+**The city.** A small ROUND city in the desert, ringed by a low wall and a ring road just inside it. Inside the ring: a grid of streets, warm and lit and alive at dusk. Outside the ring: only sand, wasteland, and the red sky — the dead world stays outside. The city is COZY before it is anything else: warm light in the windows, soft neon, steam curling up from street grates into the dusk, everything close together. Not too big — a few minutes to cross at speed — density over sprawl, always.
+
+**The Tower.** At the exact center stands THE TOWER, the tallest building, lit from inside, visible from every street — the landmark you navigate by.
+
+**The streets.** A clean grid, wide enough to drive fast and drift wide. Casinos and hotels with glowing Cyrillic signs, small shops, apartment blocks with lit windows — the windows are emissive texture, not geometry. Streetlights pool warm light along every block. The car now starts on a street near the Tower instead of the test pad.
+
+**The trains.** An oval train route (the Кольцевая) loops the city between the center and the ring. TWO trains run it in opposite directions, lit carriages, moving at a steady pace, forever. Platforms stand at intervals along the loop, on both sides where the street plan allows; a few platforms have a downstairs. In this phase the trains simply run — riding and fighting on them comes later.
+
+**Performance is law.** Instanced, low-poly buildings; one shadow-casting light; light fog for atmosphere and draw distance; glow does the richness, never geometry. If the frame rate dips, detail leaves before size does.
