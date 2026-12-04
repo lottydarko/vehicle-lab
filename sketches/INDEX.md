@@ -1,0 +1,11 @@
+# Picture references — vehicle-lab
+
+- `01-soviet-sedan-body.webp` — THE BODY. The editor's pick exterior; governs the car's shape and wear.
+- `02-cockpit-soviet-steel.webp` — THE COCKPIT. Lotty's pick ("I love number five"); governs the interior.
+- `03-cockpit-base.webp` — cockpit state: cruising, dash live.
+- `04-cockpit-turning.webp` — cockpit state: wheel cranked, signal blinking, horizon banking.
+- `05-cockpit-brake-drift.webp` — cockpit state: brake + drift lever. NOTE (Dec 3, 2026 amendment): the feet/pedal framing in this sketch is SUPERSEDED — in the build, feet stay hidden under the dash; pedal states read on the dashboard lamps. The lever, lamps, and slide still govern.
+- `06-cockpit-reverse-gas.webp` — cockpit state: R lit, rear-view screen awake, acceleration LEDs.
+- `07-city-in-the-desert.webp` — the city this car will drive in (phase 2; backdrop only in the test map).
+
+For Studio: attach 01 + 02 as the picture references with the founding prompt.
