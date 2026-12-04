@@ -57,4 +57,6 @@ The test pad grows into the city it was always facing. Keep the car, the cockpit
 
 **The trains.** An oval train route (the Кольцевая) loops the city between the center and the ring. TWO trains run it in opposite directions, lit carriages, moving at a steady pace, forever. Platforms stand at intervals along the loop, on both sides where the street plan allows; a few platforms have a downstairs. In this phase the trains simply run — riding and fighting on them comes later.
 
+**Flying traffic.** The sky inside the ring is alive: simple hover cars — boxy Soviet shapes like yours, lit windows, soft engine glow — stream along a few fixed air lanes at set heights above the streets, some circling the Tower, some crossing the grid, none of them colliding with anything. They are pure motion and light: instanced bodies on looping paths, no physics, no brains. From the cockpit they read as rivers of light in the dusk — the city breathing above you.
+
 **Performance is law.** Instanced, low-poly buildings; one shadow-casting light; light fog for atmosphere and draw distance; glow does the richness, never geometry. If the frame rate dips, detail leaves before size does.
