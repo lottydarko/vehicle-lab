@@ -80,3 +80,7 @@ The test pad grows into the city it was always facing. Keep the car, the cockpit
 **The city's music.** European EDM and pop plays in the city — bleeding out of market speakers, lit windows, and passing cars, swelling as you near the market level, thinning to nothing in the open air between levels. Through the cabin's vacuum seal it arrives muffled and warm, exactly like everything outside. It is the city's voice: bright, European, alive.
 
 **Performance is law.** Instanced, low-poly buildings; one shadow-casting light; light fog for atmosphere and draw distance; glow does the richness, never geometry. If the frame rate dips, detail leaves before size does.
+
+## Amendment 20 — You Can See the Glass
+
+The windshield must always READ as glass between the driver and the world — never an invisible hole. Subtle, always present: a faint reflection of the dash lights and the driver's own gloves ghosting on the inner surface, a soft glare band where the dusk light strikes the angle, the slightest tint and edge-darkening at the frame, fine dust and micro-scratches that catch the light when the car turns toward the sun, and the breath fog at idle that was already law. Looking through it, you see the city — and you always know the glass is there. It never fogs the view, never mirrors the scene, never gets in the way: presence, not obstruction.
