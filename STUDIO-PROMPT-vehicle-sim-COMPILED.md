@@ -63,6 +63,8 @@ The test pad grows into the city it was always facing. Keep the car, the cockpit
 
 **Flying traffic.** The sky inside the ring is alive: simple hover cars — boxy Soviet shapes like yours, lit windows, soft engine glow — stream along a few fixed air lanes at set heights above the streets, some circling the Tower, some crossing the grid, none of them colliding with anything. They are pure motion and light: instanced bodies on looping paths, no physics, no brains. From the cockpit they read as rivers of light in the dusk — the city breathing above you.
 
+**The Tower beacon.** At the Tower's top, a slow rotating beacon sweeps its light across every layer in turn — one calm revolution, always moving. From anywhere in the city, ground or sky, you can find the center by its sweep. Navigation and mood in a single lamp.
+
 **The city's music.** European EDM and pop plays in the city — bleeding out of market speakers, lit windows, and passing cars, swelling as you near the market level, thinning to nothing in the open air between levels. Through the cabin's vacuum seal it arrives muffled and warm, exactly like everything outside. It is the city's voice: bright, European, alive.
 
 **Performance is law.** Instanced, low-poly buildings; one shadow-casting light; light fog for atmosphere and draw distance; glow does the richness, never geometry. If the frame rate dips, detail leaves before size does.
