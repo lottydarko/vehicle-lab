@@ -29,3 +29,14 @@ Build me a vehicle simulator. I am sitting in the driver's seat of a Soviet hove
 - **Reference photos:** the attached photos govern the design — the sedan photo is the body; the cockpit photos are the interior and its animation states; the straight-ahead photo is the exact driving view with gloved hands; the 360 panorama is the full cabin layout; the EVOLUTION sketch is the cockpit's target frame — if the seat doesn't look like that, it isn't done; the aerial city photo is the distant horizon glow.
 - **Test map:** one flat desert pad, roughly 400 × 400 m — a start pad, a cone slalom line, two low blocks to circle, a long straight for top speed, open sky above for the climb, and the distant neon city glow + tower silhouette on the horizon (backdrop only, unreachable). Dusk light.
 - **Proof at the end:** the app loads straight into the driver's seat, engine on, ready to drive. No setup screens.
+
+## Amendment 17 — The Driver Is Real (v3 fixes)
+
+1. **SEAT FORWARD.** The driver sits in a natural, CLOSE driving position: the wheel is near and large in frame, the dash wraps tight around the driver, the windshield is near. The earlier "camera back" instruction is STRUCK — the wide view comes from the LENS ONLY (field of view ~105 degrees), never from moving the seat or camera away from the car.
+2. **ARMS ARE HUMAN.** Natural arm length with a natural elbow bend. No elongated arms, ever.
+3. **THE HANDS ENGINE GLOVES.** The gloves are the actual Hands Engine gloves — real leather grain, stitching, seams, and wear, reading real at arm's length. No generic substitute gloves.
+4. **FLOWING SLEEVES.** The fabric and leather on the arms flows — it ripples, shifts, and settles with the arms' motion, most visibly when a hand leaves the wheel to work a control and returns.
+5. **NO BARE SURFACES.** The lower dash and both side consoles carry real controls — switches, lamps, levers, small screens. No empty black plains anywhere in the cockpit.
+6. **STEAMY MATERIALS.** Brass fittings, exposed pipes, rivets, worn steel plate. Kill the flat black plastic look.
+7. **GLASS AND GAUGES.** The gauge band rides tight at the very top of the dash; the header panel above the windshield shrinks; the windshield glass is taller.
+8. **STEEL FLOOR.** The floor is steel plate (the glowing antigravity seam down its center stays). No wooden plank look.
