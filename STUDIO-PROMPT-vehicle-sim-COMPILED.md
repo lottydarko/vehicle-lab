@@ -63,6 +63,8 @@ The test pad grows into the city it was always facing. Keep the car, the cockpit
 
 **Flying traffic.** The sky inside the ring is alive: simple hover cars — boxy Soviet shapes like yours, lit windows, soft engine glow — stream along a few fixed air lanes at set heights above the streets, some circling the Tower, some crossing the grid, none of them colliding with anything. They are pure motion and light: instanced bodies on looping paths, no physics, no brains. From the cockpit they read as rivers of light in the dusk — the city breathing above you.
 
+**The Controller.** The Tower has a controller — a calm voice on the cabin radio, speaking Russian, who runs the city's sky: he clears you for the landing pads, greets you when you lift off from the garage, warns you when a train or a traffic stream crosses your line, and now and then points you at the market. He is the city's human voice, heard muffled-warm through the seal like everything outside, and he never talks too much — a few words, then the music again.
+
 **The undersides.** Every floating slab has a finished underside: exposed pipes, hanging work lamps, steam vents, cable runs, antigravity machinery glowing at its heart. Flying UNDER a level is its own place — a warm mechanical underworld of light and steam between the bright slab above and the streets below. No empty bellies: if a slab can be seen from below, it is built for below.
 
 **The market level.** One whole floating slab is a night market: rows of stalls under string lights, steam rising off food carts, crates and awnings and warm crowds of light. It is the coziest place in the city and a destination in itself — you fly up through the dusk and the market's glow and music reach you before you land.
