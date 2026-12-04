@@ -9,3 +9,5 @@
 - `07-city-in-the-desert.webp` — the city this car will drive in (phase 2; backdrop only in the test map).
 
 For Studio: attach 01 + 02 as the picture references with the founding prompt.
+- `08-cockpit-straight-ahead.webp` — the straight-ahead seat view: wheel centered, GLOVED hands at nine and three, dash straight on. Governs the default driving camera and the glove look.
+- `09-cockpit-panorama-360.webp` — the 360 cabin panorama: full interior layout — dash, both seats, doors, rear bench. Governs the cabin's full geometry.
