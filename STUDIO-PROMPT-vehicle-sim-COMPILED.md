@@ -84,3 +84,13 @@ The test pad grows into the city it was always facing. Keep the car, the cockpit
 ## Amendment 20 — You Can See the Glass
 
 The windshield must always READ as glass between the driver and the world — never an invisible hole. Subtle, always present: a faint reflection of the dash lights and the driver's own gloves ghosting on the inner surface, a soft glare band where the dusk light strikes the angle, the slightest tint and edge-darkening at the frame, fine dust and micro-scratches that catch the light when the car turns toward the sun, and the breath fog at idle that was already law. Looking through it, you see the city — and you always know the glass is there. It never fogs the view, never mirrors the scene, never gets in the way: presence, not obstruction.
+
+## Amendment 21 — Hands On The Wheel, Rings Together (v4 fixes)
+
+Three fixes, nothing else changes.
+
+1. **THE HANDS EXIST AND THEY ARE ON THE WHEEL.** In the current build there are no hands at all — two large tan blobs sit at the bottom of the frame where the driver should be. DELETE the blobs entirely; they are not hands and nothing like them may remain. In their place: the Hands Engine hands, articulated, fingers wrapped around the steering wheel at nine and three, gripping it, turning with it. If the hands are not visibly holding the wheel in the straight-ahead view, the build is not done.
+
+2. **THE GLOVES ARE THE GLOVES.** The hands wear the Hands Engine gloves — dark leather, grain, stitching, seams, wear — reading as real gloves at arm's length. Not tan, not smooth, not mitten-shaped. The tan color of the blobs must not survive anywhere on the driver.
+
+3. **THE RINGS COME TOGETHER.** Every gauge ring lives in ONE tight, continuous band at the very top of the dashboard — shoulder to shoulder, no gaps, no strays. No rings floating in the header panel, no second scattered row mid-dash, no ring apart from the band. One band, tight, at the top — and the header above the windshield stays clean glass frame.
