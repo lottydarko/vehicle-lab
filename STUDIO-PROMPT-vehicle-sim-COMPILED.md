@@ -40,3 +40,7 @@ Build me a vehicle simulator. I am sitting in the driver's seat of a Soviet hove
 6. **STEAMY MATERIALS.** Brass fittings, exposed pipes, rivets, worn steel plate. Kill the flat black plastic look.
 7. **GLASS AND GAUGES.** The gauge band rides tight at the very top of the dash; the header panel above the windshield shrinks; the windshield glass is taller.
 8. **STEEL FLOOR.** The floor is steel plate (the glowing antigravity seam down its center stays). No wooden plank look.
+
+## Amendment 18 — The Free Stack
+
+Add these packages and use them: **@dimforge/rapier3d-compat** (the Rapier physics engine) runs the car's physics — the hover float, the bob, collisions with the pads and blocks, the drift — real physics underneath, tuned soft and forgiving exactly as the handling law describes. **postprocessing** carries the graphics pass (the bloom above all). three.js and Vite are already the base and stay. Nothing else changes.
