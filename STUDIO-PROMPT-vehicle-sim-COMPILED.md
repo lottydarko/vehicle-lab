@@ -63,6 +63,8 @@ The test pad grows into the city it was always facing. Keep the car, the cockpit
 
 **Flying traffic.** The sky inside the ring is alive: simple hover cars — boxy Soviet shapes like yours, lit windows, soft engine glow — stream along a few fixed air lanes at set heights above the streets, some circling the Tower, some crossing the grid, none of them colliding with anything. They are pure motion and light: instanced bodies on looping paths, no physics, no brains. From the cockpit they read as rivers of light in the dusk — the city breathing above you.
 
+**The undersides.** Every floating slab has a finished underside: exposed pipes, hanging work lamps, steam vents, cable runs, antigravity machinery glowing at its heart. Flying UNDER a level is its own place — a warm mechanical underworld of light and steam between the bright slab above and the streets below. No empty bellies: if a slab can be seen from below, it is built for below.
+
 **The market level.** One whole floating slab is a night market: rows of stalls under string lights, steam rising off food carts, crates and awnings and warm crowds of light. It is the coziest place in the city and a destination in itself — you fly up through the dusk and the market's glow and music reach you before you land.
 
 **Landing pads.** Marked pads — a ring of lamps, a painted circle — sit on the floating slabs and the taller rooftops, and you can set the car down on any of them. Landing is gentle: the hover settles, the engine sighs down to idle, the city hums around you. Parking is a pleasure here, not a menu. Take off again whenever you like.
