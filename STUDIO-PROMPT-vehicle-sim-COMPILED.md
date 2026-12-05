@@ -94,3 +94,11 @@ Three fixes, nothing else changes.
 2. **THE GLOVES ARE THE GLOVES.** The hands wear the Hands Engine gloves — dark leather, grain, stitching, seams, wear — reading as real gloves at arm's length. Not tan, not smooth, not mitten-shaped. The tan color of the blobs must not survive anywhere on the driver.
 
 3. **THE RINGS COME TOGETHER.** Every gauge ring lives in ONE tight, continuous band at the very top of the dashboard — shoulder to shoulder, no gaps, no strays. No rings floating in the header panel, no second scattered row mid-dash, no ring apart from the band. One band, tight, at the top — and the header above the windshield stays clean glass frame.
+
+## Amendment 22 — Third Person (an option, never a replacement)
+
+The car can also be flown from OUTSIDE. A camera toggle — the View button on the pad, C on the keyboard — switches between the cockpit and a third-person camera floating behind and slightly above the car, and the switch is instant, mid-flight, whenever the pilot wants it.
+
+In third person there are no hands and no cockpit: you see the whole machine — the Soviet hover body riding its bob, steam breathing from the side vents, the landing gear of light beneath it, the side guns flashing when the bumpers fire. The car itself becomes the display: its lamps, its lean in the turns, its press-back under acceleration carry everything the dash carried inside.
+
+The cockpit stays the default and the primary way to fly — the dash, the gloves, the glass are the game's heart. Third person is an OPTION the pilot chooses, for watching the car move through the city he built. Nothing about the handling changes between the two views: same float, same nerve, same city.
